@@ -1,0 +1,28 @@
+/* Styling the Body of the webpage */
+body {
+    background-color: azure;
+}
+
+h1 {
+    font-family: 'Georgia', serif;
+    font-size: 3em;
+    text-align: center;
+}
+
+p {
+    padding: 1em;
+    font-size: 2em;
+    color: goldenrod;
+    text-align: center;
+}
+
+img {
+     border: 2px solid #ddd; /* Add a solid gray border */
+
+    display: block; /* Removes bottom margin space if the image is inside inline content. This is needed to center the img */
+
+    margin: 0 auto; /* Centers the image horizontally */
+
+    width: 100%; /* Set the width to one-third of the screen */
+
+}
